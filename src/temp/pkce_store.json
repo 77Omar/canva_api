@@ -1,0 +1,18 @@
+[
+  [
+    "state_1770046341831_04tnwux37",
+    {
+      "codeVerifier": "oEMRpluVpRG43oPCsYcKVU7hqtI5ZvqMjqeWkx3fTno",
+      "expires": 1770046941832,
+      "createdAt": "2026-02-02T15:32:21.832Z"
+    }
+  ],
+  [
+    "state_1770046383917_vfijwwiky",
+    {
+      "codeVerifier": "CyCDOgvQpBO_FdT_mMmqLrWC8hFWt2xXls6IQ-FnKNk",
+      "expires": 1770046983917,
+      "createdAt": "2026-02-02T15:33:03.917Z"
+    }
+  ]
+]
