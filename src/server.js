@@ -1,0 +1,45 @@
+const app = require('./app');
+const config = require('./config');
+
+const PORT = config.server.port;
+
+app.listen(PORT, () => {
+  console.log('\n' + '='.repeat(60));
+  console.log(' Canva Connect Backend API');
+  console.log('='.repeat(60));
+  console.log(` Serveur: http://localhost:${PORT}`);
+  console.log(` Environnement: ${config.server.env}`);
+  console.log('='.repeat(60));
+  console.log(' Endpoints disponibles:');
+  console.log('');
+  console.log('  Général:');
+  console.log('    GET  /                           → Documentation');
+  console.log('    GET  /api/health                 → Health check');
+  console.log('');
+  console.log('  Authentification:');
+  console.log('    GET  /api/auth/login             → Initier OAuth');
+  console.log('    GET  /api/auth/callback          → Callback OAuth');
+  console.log('    POST /api/auth/refresh           → Rafraîchir token');
+  console.log('');
+  console.log('  Utilisateur:');
+  console.log('    GET  /api/users/me               → Profil (Auth requis)');
+  console.log('');
+  console.log('  Designs:');
+  console.log('    POST /api/designs                → Créer (Auth requis)');
+  console.log('    GET  /api/designs/:id            → Obtenir (Auth requis)');
+  console.log('    POST /api/designs/:id/export     → Exporter (Auth requis)');
+  console.log('');
+  console.log('  Exports:');
+  console.log('    GET  /api/exports/:id            → Statut (Auth requis)');
+  console.log('');
+  console.log('  Assets:');
+  console.log('    POST /api/assets/upload          → Upload (Auth requis)');
+  console.log('    GET  /api/assets/:id             → Obtenir (Auth requis)');
+  console.log('');
+  console.log('  Dossiers:');
+  console.log('    GET  /api/folders/:id            → Obtenir (Auth requis)');
+  console.log('');
+  console.log('='.repeat(60));
+  console.log(' Le serveur est prêt !');
+  console.log('='.repeat(60) + '\n');
+});
